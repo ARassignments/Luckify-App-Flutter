@@ -53,14 +53,14 @@ class MyApp extends StatelessWidget {
             highlightColor: Colors.transparent, // removes highlight globally
             splashColor: Colors.transparent, // removes splash globally
             hoverColor: Colors.transparent,
-            // brightness: Brightness.light,
-            // scaffoldBackgroundColor: AppColor.white,
-            // inputDecorationTheme: AppInputDecoration.inputDecorationTheme(false),
+            brightness: Brightness.light,
+            scaffoldBackgroundColor: AppColor.white,
+            inputDecorationTheme: AppInputDecoration.inputDecorationTheme(false),
             iconTheme: IconThemeData(color: AppColor.neutral_70),
             primaryColor: AppColor.black,
-            brightness: Brightness.dark,
-            scaffoldBackgroundColor: AppColor.neutral_100,
-            inputDecorationTheme: AppInputDecoration.inputDecorationTheme(true),
+            // brightness: Brightness.dark,
+            // scaffoldBackgroundColor: AppColor.neutral_100,
+            // inputDecorationTheme: AppInputDecoration.inputDecorationTheme(true),
           ),
           themeMode: themeMode, // 👈 controlled by ThemeController
           builder: (context, child) {

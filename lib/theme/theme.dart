@@ -412,7 +412,7 @@ class FlatButton extends StatelessWidget {
         style: ElevatedButton.styleFrom(
           disabledBackgroundColor: isDark
               ? AppColor.primary_50.withOpacity(0.2)
-              : AppColor.black.withOpacity(0.2),
+              : AppColor.black,
           backgroundColor: isDark ? AppColor.white : AppColor.black,
           textStyle: AppFontFamily.medium_16,
           padding: const EdgeInsets.symmetric(horizontal: 32, vertical: 20),

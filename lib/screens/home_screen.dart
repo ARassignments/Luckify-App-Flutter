@@ -51,6 +51,14 @@ class _HomeScreenState extends State<HomeScreen> {
             ),
           ],
         ),
+        actions: [
+          Row(
+            spacing: 10,
+            children: [
+            Image.asset("assets/images/aptech_logo.png", height: 120, width: 80),
+            Image.asset("assets/images/vission_logo.png", height: 120, width: 80),
+          ],)
+        ],
       ),
       body: Center(
         child: Column(
